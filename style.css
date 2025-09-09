@@ -1,0 +1,96 @@
+
+
+/* ----------------------- */
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fonte base */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  background-color: white;
+  color: #333;
+}
+
+
+
+/* Cabeçalho */
+header {
+  background-color: pink;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Navegação */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Container de conteúdo */
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Seções */
+.section {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+/* Tabela */
+table {
+  width: 100%;
+  border: none;
+  margin-top: 10px;
+}
+
+td {
+  border: none;
+  padding: 10px;
+  text-align: center;
+}
+
+/* Rodapé */
+footer {
+  background-color: lightpink;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  td {
+    font-size: 14px;
+  }
+}
